@@ -13,6 +13,10 @@ Abaixo temos algumas imagens de como ficou o  resultado da implementação.
 
 ![Figura 2 - Intersecção da esfera com alguns triângulos.](https://uploaddeimagens.com.br/images/002/573/992/full/IRT2.png?1586198938)
 
+### Referências
+
+https://en.wikipedia.org/wiki/M%C3%B6ller%E2%80%93Trumbore_intersection_algorithm.
+
 
 
 
